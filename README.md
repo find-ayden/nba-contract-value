@@ -2,6 +2,8 @@
 
 **Which NBA players give their teams the most and least value per dollar?**
 
+**[Explore the interactive Tableau dashboard](https://public.tableau.com/app/profile/ayden.adejobi/viz/PlayerContractValue/NBAContractValue)**
+
 ![Best and worst contract value among veterans](dashboard/best_and_worst_value.png)
 
 ## Findings
@@ -15,8 +17,6 @@
 1. **Market value:** a regression on 220 veterans predicts pay from points per game and BPM. Each veteran is priced by a model trained on the other 219, so no one's own salary influences their estimate. It explains 64% of the differences in pay, with a typical miss of $7.4M.
 2. **Impact value:** a fixed price per unit of VORP, which measures total impact over the season.
 3. **Verdict:** a player is a bargain or an overpay only when both estimates differ from actual salary by more than $7.4M in the same direction. Overpays with under 50 games are labeled "Missed time."
-
-The dashboard is next.
 
 ## Data
 
