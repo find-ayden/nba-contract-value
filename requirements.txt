@@ -3,6 +3,5 @@ nba_api
 scikit-learn
 statsmodels
 matplotlib
-seaborn
 jupyter
 openpyxl

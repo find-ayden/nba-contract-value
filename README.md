@@ -12,7 +12,7 @@
 
 ## Method
 
-1. **Market value:** a regression on 220 veterans predicts pay from points per game and BPM. Each player is priced by models that never saw their salary. It explains 64% of the differences in pay, with a typical miss of $7.4M.
+1. **Market value:** a regression on 220 veterans predicts pay from points per game and BPM. Each veteran is priced by a model trained on the other 219, so no one's own salary influences their estimate. It explains 64% of the differences in pay, with a typical miss of $7.4M.
 2. **Impact value:** a fixed price per unit of VORP, which measures total impact over the season.
 3. **Verdict:** a player is a bargain or an overpay only when both estimates differ from actual salary by more than $7.4M in the same direction. Overpays with under 50 games are labeled "Missed time."
 
@@ -45,6 +45,7 @@ python3 -m venv .venv
 - `sql/explore.sql` has starter queries
 - `notebooks/01_explore.ipynb` checks the data and takes a first look at pay and production
 - `src/value_model.py` estimates each player's worth and assigns a verdict
+- `src/chart_style.py` holds the colors and formatting the charts share
 - `notebooks/02_value_model.ipynb` explains the model, tests it, and shows the rankings
 
 ## Limitations
